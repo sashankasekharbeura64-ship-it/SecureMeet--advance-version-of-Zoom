@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef2f6; color: #14263b; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 680px; margin: auto; padding: 24px 16px; }
+h1 { border-bottom: 4px solid #0b7a68; padding-bottom: 8px; }
+section { background: #fff; border: 1px solid #cfd9e3; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+label { display: block; margin: 8px 0; }
+input:not([type=checkbox]) { display: block; width: 100%; padding: 10px; margin: 4px 0 8px; border: 1px solid #9fb0c2; border-radius: 4px; font: inherit; }
+button { background: #0b7a68; color: #fff; border: 0; border-radius: 4px; padding: 8px 14px; font: inherit; cursor: pointer; }
+button.link { display: block; background: none; color: #0b7a68; padding: 12px 0 0; }
+video { display: block; width: 100%; max-width: 360px; background: #14263b; margin: 8px 0; }
+code { overflow-wrap: anywhere; }
+.msg { color: #9a3412; }
